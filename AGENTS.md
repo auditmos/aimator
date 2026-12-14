@@ -23,6 +23,10 @@ build when a documented command or flag is missing from `--help`, when a local l
 at nothing, and when an implemented stage has no page, so this is enforced rather than
 remembered. It cannot check prose, so a renamed concept is still yours to carry across.
 
+A choice between alternatives is recorded in `decisions/<topic>.md`, at the top level and
+not under `docs/`: a decision is a record of its day and may name a flag or a command that
+is gone since, which the documentation test would refuse in a page under `docs/`.
+
 Stages 0 through 12 are implemented. Stage 11 lifts which line each character says, where,
 and when, from the attributed lines stage 3 writes, buys each line in its speaker's voice,
 and hands the accepted lines to stage 10's mix as one more stem of speech, which is what
